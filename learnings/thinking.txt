@@ -1,0 +1,12 @@
+/*
+NOTE: THIS EXAMPLE WILL NOT WORK!!!
+*/
+
+// comment
+
+// a wire called a,
+// a wire called b,
+
+// there is an adder called y
+// adder will ADD a with b
+assign y = a + b;

@@ -1,0 +1,32 @@
+#! /usr/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/ivl/system.vpi";
+:vpi_module "/usr/lib/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/ivl/va_math.vpi";
+:vpi_module "/usr/lib/ivl/v2009.vpi";
+S_0x561b258b5600 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0x561b258b5790 .scope module, "mux" "mux" 3 10;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "select";
+    .port_info 1 /INPUT 8 "a";
+    .port_info 2 /INPUT 8 "b";
+    .port_info 3 /OUTPUT 8 "y";
+o0x7facbc938018 .functor BUFZ 8, c4<zzzzzzzz>; HiZ drive
+v0x561b258b5920_0 .net "a", 0 7, o0x7facbc938018;  0 drivers
+o0x7facbc938048 .functor BUFZ 8, c4<zzzzzzzz>; HiZ drive
+v0x561b258fd060_0 .net "b", 0 7, o0x7facbc938048;  0 drivers
+o0x7facbc938078 .functor BUFZ 1, c4<z>; HiZ drive
+v0x561b258fd140_0 .net "select", 0 0, o0x7facbc938078;  0 drivers
+v0x561b258fd1e0_0 .net "y", 0 7, L_0x561b258fd370;  1 drivers
+L_0x561b258fd370 .functor MUXZ 8, o0x7facbc938018, o0x7facbc938048, o0x7facbc938078, C4<>;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "exercise/mux-2x8/mux-2x8.v";

@@ -1,0 +1,26 @@
+#! /usr/bin/vvp
+:ivl_version "13.0 (stable)" "(v13_0-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/ivl/system.vpi";
+:vpi_module "/usr/lib/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/ivl/va_math.vpi";
+:vpi_module "/usr/lib/ivl/v2009.vpi";
+S_0x561ba147b510 .scope package, "$unit" "$unit" 2 1;
+ .timescale 0 0;
+S_0x561ba147b6a0 .scope module, "not_gate" "not_gate" 3 10;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "a";
+    .port_info 1 /OUTPUT 1 "b";
+o0x7fc675db1018 .functor BUFZ 1, c4<z>; HiZ drive
+L_0x561ba14c1f40 .functor NOT 1, o0x7fc675db1018, C4<0>, C4<0>, C4<0>;
+v0x561ba147b8a0_0 .net "a", 0 0, o0x7fc675db1018;  0 drivers
+v0x561ba14c1e20_0 .net "b", 0 0, L_0x561ba14c1f40;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "-";
+    "exercise/not-gate/not-gate.v";
